@@ -29,3 +29,11 @@ Rollcore stays lightweight and client-centric:
 ## MVP Scope & Success Metrics
 - **MVP Scope:** Prompt-to-playable generation covering the five launch archetypes (*Crash, Crossy Road, Mines, Roulette, Coinflip*), live browser rendering, and end-to-end pair-wise commit-reveal settlement on EVM testnet/mainnet.
 - **Key Metrics:** Time from initial prompt to published playable game; % of generated games passing deterministic fairness checks on first build; round settlement latency and repeat play rate per UGC title.
+
+## Appendix — Product Decisions
+
+- **Scene generation and rendering.** The LLM generates PixiJS scenes. Once uploaded, the scenes are rendered by the client.
+- **Permissionless house participation.** Any user can act as the house by posting games. Players match against games posted by a house.
+- **House edge.** The house edge starts at 0.10%. Rollcore token holders can change it.
+- **Multi-step randomness.** The house publishes multiple secrets to support randomness across successive steps of a round.
+- **MVP balances.** The MVP uses simulated balances.
