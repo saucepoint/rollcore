@@ -1,12 +1,20 @@
 # Rollcore — One-Page Product Doc
 
+Notes:
+* Conserve tokens
+* Types: Dice roll, interactive multi step, linear payout.
+* Crossy road collision
+* show thinking / LLM progress
+* Always 3D
+* Generate multiple versions
+
 ## Summary
 **Rollcore** is an LLM-native user-generated content (UGC) platform where anyone can design, build, and render provably fair, dice-roll-based minigames—such as **Crash, Crossy Road, Mines, Roulette, and Coinflip**—entirely through natural language. Every generated game is powered under the hood by a standardized probability engine and settled via **pair-wise commit-reveal** smart contracts for fast, trustless randomness.
 
 ## Core Product Experience
 1. **Purely LLM-Generated Creation Loop**
    - **Design:** Creators describe a game concept, theme, step logic, and risk/reward profile in plain English (e.g., a neon *Crossy Road* lane-hopper, a custom-grid *Mines* variant, or a high-volatility *Crash* curve).
-   - **Build:** The LLM synthesizes both the deterministic game rules (odds, state transitions, multiplier tables) and the complete 2D scene code, assets, and animations—no manual coding or editor tooling required.
+   - **Build:** The LLM synthesizes both the deterministic game rules (odds, state transitions, multiplier tables) and the complete 3D scene code, assets, and animations—no manual coding or editor tooling required.
    - **Render & Remix:** Games render live in the browser for instant playtesting, conversational iteration, and publishing, allowing other creators to fork and remix existing hits.
    - **Earn**: Players pay a small fee to the minigame creator
 2. **Unified "Dice-Roll" Game Primitive**
@@ -22,7 +30,7 @@
 ## Tech Stack
 Rollcore stays lightweight and client-centric:
 - **EVM Smart Contracts:** Pair-wise commit-reveal RNG and round settlement.
-- **PixiJS:** 2D WebGL rendering runtime for LLM-generated game scenes.
+- **PixiJS:** WebGL rendering runtime, with `@pixi/3d` for 3D, for LLM-generated game scenes.
 - **Vite:** Frontend build pipeline and instant preview bundling.
 - **Cloudflare Pages:** Global edge hosting and distribution.
 
